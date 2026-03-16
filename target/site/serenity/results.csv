@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Verificar login app","Creacion de una nueva cuenta","PENDING","2025-07-14T17:31:37.9435651-05:00[America/Bogota]","0.0","0.04"
+"Verificar login app","Inicio sesion correcto","SUCCESS","2025-07-17T07:09:54.6264205-05:00[America/Bogota]","0.0","33.48"
+"Registrar usuario app","Creacion de una nueva cuenta","SUCCESS","2025-07-14T20:24:20.7100581-05:00[America/Bogota]","0.0","21.22"
